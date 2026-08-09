@@ -1,6 +1,6 @@
-# URL Shortener — Production-Ready FastAPI Service
+# URL Shortener —  FastAPI Service
 
-A production-grade URL shortening service built with FastAPI, async SQLAlchemy 2.0,
+URL shortening service built with FastAPI, async SQLAlchemy 2.0,
 PostgreSQL, and Redis. Designed around the real-world traffic shape of a URL
 shortener: reads (redirects) vastly outnumber writes (link creation), so the
 system is optimized accordingly.
